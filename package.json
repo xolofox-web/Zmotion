@@ -1,0 +1,19 @@
+{
+  "name": "am-prem-toolkit",
+  "version": "2.0.0",
+  "description": "AM Prem Toolkit — Multi-platform Bot (Telegram + WhatsApp)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:telegram": "ENABLE_WHATSAPP=false node index.js",
+    "start:whatsapp": "ENABLE_TELEGRAM=false node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "pino": "^9.3.2",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
